@@ -20,7 +20,9 @@
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=hemnath-hub&label=PROFILE+VIEWS&color=EF93C4&style=for-the-badge" alt="Profile Views"/>
+
   <img src="https://img.shields.io/github/followers/hemnath-hub?label=Followers&style=for-the-badge&color=F8BBD0&labelColor=181717" alt="Followers"/>
+
   <img src="https://img.shields.io/github/stars/hemnath-hub?label=Stars&style=for-the-badge&color=FF69B4&labelColor=181717" alt="Stars"/>
 </p>
 
