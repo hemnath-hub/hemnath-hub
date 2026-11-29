@@ -132,11 +132,13 @@ I'm **Hemnath**, a passionate developer who loves building innovative applicatio
 </p>
 ---
 
+
 <!-- Contribution Snake -->
 <h2 align="center">🐍 Watch My Contributions Get Eaten!</h2>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/[YOUR_USERNAME]/[YOUR_USERNAME]/output/github-contribution-grid-snake-pink.svg" alt="Contribution Snake Animation"/>
+  <img src="https://raw.githubusercontent.com/hemnath-hub/hemnath-hub/output/github-contribution-grid-snake-pink.svg"
+  alt="Contribution Snake Animation"/>
 </p>
 
 <!-- 
