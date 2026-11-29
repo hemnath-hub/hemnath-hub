@@ -124,12 +124,13 @@ I'm **Hemnath**, a passionate developer who loves building innovative applicatio
 
 ---
 
-<!-- Activity Graph -->
-<!-- Activity Graph -->
+<!-- Contribution Activity -->
 <h2 align="center">📈 Contribution Activity</h2>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=hemnath-hub&bg_color=0D1117&color=F8BBD0&line=EF93C4&point=FF69B4&area=true&hide_border=true&custom_title=My%20GitHub%20Contribution%20Graph" alt="GitHub Activity Graph"/>
+  <a href="https://github.com/hemnath-hub">
+    <img src="https://img.shields.io/badge/View-GitHub_Contributions-EF93C4?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
 </p>
 
 
@@ -207,11 +208,18 @@ Full-stack Courier Employee Management System built using Java 17, Spring Boot, 
 
 ---
 
-<!-- Achievements -->
+<!-- GitHub Achievements -->
 <h2 align="center">🏆 GitHub Achievements</h2>
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=hemnath-hub&theme=juicyfresh&no-frame=true&no-bg=true&margin-w=10&column=4" alt="GitHub Trophies"/>
+  <a href="https://github.com/hemnath-hub">
+    <img src="https://img.shields.io/badge/View_My_Achievements-GitHub-EF93C4?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+</p>
+
+<p align="center">
+  Explore my GitHub profile to see my repositories,
+  contributions, and achievements.
 </p>
 
 ---
