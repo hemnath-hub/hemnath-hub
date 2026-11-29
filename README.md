@@ -105,13 +105,14 @@ I'm **Hemnath**, a passionate developer who loves building innovative applicatio
 ---
 
 <!-- GitHub Statistics -->
+
 <h2 align="center">📊 GitHub Statistics</h2>
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=[YOUR_USERNAME]&show_icons=true&count_private=true&hide_border=true&title_color=EF93C4&icon_color=FF69B4&text_color=F8BBD0&bg_color=0D1117&rank_icon=github" alt="GitHub Stats"/>
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=[YOUR_USERNAME]&layout=compact&hide_border=true&title_color=EF93C4&text_color=F8BBD0&bg_color=0D1117" alt="Top Languages"/>
-</p>
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=hemnath-hub&show_icons=true&count_private=true&hide_border=true&title_color=EF93C4&icon_color=FF69B4&text_color=F8BBD0&bg_color=0D1117&rank_icon=github" alt="GitHub Stats"/>
 
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hemnath-hub&layout=compact&hide_border=true&title_color=EF93C4&text_color=F8BBD0&bg_color=0D1117" alt="Top Languages"/>
+</p>
 ---
 
 <!-- GitHub Streak -->
@@ -128,11 +129,8 @@ I'm **Hemnath**, a passionate developer who loves building innovative applicatio
 <h2 align="center">📈 Contribution Activity</h2>
 
 <p align="center">
-  <img width="100%"
-  src="https://github-readme-activity-graph.vercel.app/graph?username=hemnath-hub&bg_color=0D1117&color=F8BBD0&line=EF93C4&point=FF69B4&area=true&hide_border=true&custom_title=My%20GitHub%20Contribution%20Graph"
-  alt="GitHub Activity Graph"/>
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=hemnath-hub&bg_color=0D1117&color=F8BBD0&line=EF93C4&point=FF69B4&area=true&hide_border=true&custom_title=My%20GitHub%20Contribution%20Graph" alt="GitHub Activity Graph"/>
 </p>
----
 
 
 <!-- Contribution Snake -->
@@ -213,7 +211,7 @@ Full-stack Courier Employee Management System built using Java 17, Spring Boot, 
 <h2 align="center">🏆 GitHub Achievements</h2>
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=[YOUR_USERNAME]&theme=juicyfresh&no-frame=true&no-bg=true&margin-w=10&column=4" alt="GitHub Trophies"/>
+  <img src="https://github-profile-trophy.vercel.app/?username=hemnath-hub&theme=juicyfresh&no-frame=true&no-bg=true&margin-w=10&column=4" alt="GitHub Trophies"/>
 </p>
 
 ---
