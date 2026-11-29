@@ -19,9 +19,9 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=[YOUR_USERNAME]&label=PROFILE+VIEWS&color=EF93C4&style=for-the-badge" alt="Profile Views"/>
-  <img src="https://img.shields.io/github/followers/[YOUR_USERNAME]?label=Followers&style=for-the-badge&color=F8BBD0&labelColor=181717" alt="Followers"/>
-  <img src="https://img.shields.io/github/stars/[YOUR_USERNAME]?label=Stars&style=for-the-badge&color=FF69B4&labelColor=181717" alt="Stars"/>
+  <img src="https://komarev.com/ghpvc/?username=hemnath-hub&label=PROFILE+VIEWS&color=EF93C4&style=for-the-badge" alt="Profile Views"/>
+  <img src="https://img.shields.io/github/followers/hemnath-hub?label=Followers&style=for-the-badge&color=F8BBD0&labelColor=181717" alt="Followers"/>
+  <img src="https://img.shields.io/github/stars/hemnath-hub?label=Stars&style=for-the-badge&color=FF69B4&labelColor=181717" alt="Stars"/>
 </p>
 
 ---
@@ -49,7 +49,7 @@ I'm **Hemnath**, a passionate developer who loves building innovative applicatio
 </td>
 <td width="35%" align="center" valign="middle">
 
-<img src="[YOUR_PROFILE_IMAGE_URL]" width="220" alt="Profile Illustration"/>
+<img src="https://github.com/hemnath-hub.png" width="180" alt="Hemnath GitHub Profile"/>
 
 </td>
 </tr>
@@ -122,12 +122,14 @@ I'm **Hemnath**, a passionate developer who loves building innovative applicatio
 ---
 
 <!-- Activity Graph -->
+<!-- Activity Graph -->
 <h2 align="center">📈 Contribution Activity</h2>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=[YOUR_USERNAME]&bg_color=0D1117&color=F8BBD0&line=EF93C4&point=FF69B4&area=true&hide_border=true&custom_title=My%20GitHub%20Contribution%20Graph" alt="GitHub Activity Graph"/>
+  <img width="100%"
+  src="https://github-readme-activity-graph.vercel.app/graph?username=hemnath-hub&bg_color=0D1117&color=F8BBD0&line=EF93C4&point=FF69B4&area=true&hide_border=true&custom_title=My%20GitHub%20Contribution%20Graph"
+  alt="GitHub Activity Graph"/>
 </p>
-
 ---
 
 <!-- Contribution Snake -->
